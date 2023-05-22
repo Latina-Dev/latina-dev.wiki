@@ -1,0 +1,13 @@
+![Latina Dev](https://i.imgur.com/F74wg60.png)
+
+## About Latina Dev
+
+### Mission
+
+Latina Dev is an open-source directory of Latina software engineers at the student, IC, and leadership levels.
+
+Our goal is to increase visibility and access to valuable opportunities.
+
+### Vision
+
+Amplify opportunities for over 1,000 Latina software engineers by 2025.
